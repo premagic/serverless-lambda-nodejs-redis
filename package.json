@@ -5,13 +5,13 @@
   "main": "handler.js",
   "dependencies": {
     "moment": "^2.24.0",
-    "mongoose": "^5.9.7",
+    "mongoose": "^9.7.0",
     "redis": "^3.0.2"
   },
   "devDependencies": {
     "prettier": "^2.0.2",
     "serverless-dotenv-plugin": "^2.3.2",
-    "serverless-offline": "^6.1.3"
+    "serverless-offline": "^14.7.2"
   },
   "scripts": {
     "start": "sls offline start",
